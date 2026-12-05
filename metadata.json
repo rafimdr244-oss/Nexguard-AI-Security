@@ -1,0 +1,6 @@
+{
+  "name": "NEXA iManager AI",
+  "description": "Intelligent personal device management platform with AI-powered spam detection, health activity tracking, security analytics, digital wellbeing, and smart automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
